@@ -26,8 +26,6 @@ arr2 = np.array([[6,5,3],[2,6,9]])
 new = np.hstack((arr1,arr2))
 print("New Array : \n",new)
 
-# Question 5: Create two compatible 2-D arrays and compare
-# the shapes obtained after applying np.vstack() and np.hstack() to them.
 # que 5
 import numpy as np
 arr1 = np.array([[1,2,3],[4,5,6]])
@@ -66,7 +64,6 @@ new = np.vstack((a1,a2,a3))
 print("New : ",new)
 
 # que 9
-# Question 9: Create three 1-D NumPy arrays and combine them horizontally using np.hstack().
 import numpy as np
 a1 = np.array([10,20,30])
 a2 = np.array([40,50,60])
@@ -84,9 +81,3 @@ print("new1 : ",new1)
 print("Shape : ",new1.shape)
 print("new2 : ",new2)
 print("Shape : ",new2.shape)
-
-
-
-# Question 10: Write a NumPy program demonstrating the structural difference between vertical 
-# stacking using np.vstack() and horizontal stacking using np.hstack(). 
-# Display both resulting arrays and their shapes.v   
