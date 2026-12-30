@@ -191,3 +191,5 @@ print("data type of original array : ",arr.dtype)
 
 print("new array : ",new)
 print("new array data type : ",new.dtype)
+# During float-to-integer conversion, fractional parts are truncated.
+# Therefore, decimal information is lost and values are not rounded.
